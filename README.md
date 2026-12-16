@@ -11,12 +11,13 @@ Entry for the [Cold Email Formula Any Sales Team Can Send](https://make.fun/boun
 > SUBJECTS - pick one:
 > 1. [Company]'s [trigger: new Austin office]
 > 2. Cutting [pain: rep ramp time] at [Company]
-> 3. How [peer company] got [result: 31% more replies]
+> 3. How [peer] got [result: 31% more replies]
 > 4. Worth a look, [Name]?
-> OPENER: Saw [trigger: you just hired 12 reps] - teams at that stage usually feel [pain: slow ramp] first. We help [role: sales leaders] [outcome: get new reps booking meetings in week one]; [peer company] cut [metric: ramp time] by [X%] in [30 days].
-> CTA: Reply 'send' and I will share a 2-minute teardown of how it would work for [Company] - no deck, and no call unless you ask.
-> FOLLOW-UP (day 3): [Name], I drafted that teardown for [Company] - first finding: [specific gap you spotted]. Want me to send it? If [pain] is not a priority, reply 'no' and I will close the loop.
-> FILL IN 30 SECONDS: [trigger] = a recent change, [pain] = the costly problem, [outcome] = the measurable win, [peer]/[X%] = your best proof. Send plain text, no links or images in email one.
+> OPENER: Saw [trigger: you just hired 12 reps] - at that stage [pain: slow ramp] usually costs [cost: a full quarter of quota]. We help [role: sales leaders] [outcome: get new reps booking meetings in week one]; [peer] cut [metric: ramp time] by [X%] in [30 days].
+> CTA: Permission to send a 2-minute teardown for [Company]? Reply 'send' - no deck, no call unless you ask.
+> FOLLOW-UP (day 3): [Name], drafted it anyway - first finding: [specific gap you spotted]. Want it? If [pain] is not a priority, reply 'no' and I will close the loop.
+> P.S. Already have [tool/process]? This sits on top of it - nothing to rip out.
+> FILL IN 30 SECONDS: [trigger] = recent change, [pain] = costly problem, [outcome] = measurable win, [peer]/[X%] = best proof. Plain text, no links or images in email one - lands in the inbox.
 
 ## How it works
 
